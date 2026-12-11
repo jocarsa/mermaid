@@ -1,6 +1,8 @@
 # mermaid
 ```mermaid
 flowchart TD
-	A[inicio] --> B[medio]
-  B --> C[final]
+	A[CSS] --> B[HTML]
+  B --> C[JS]
+  D --> E[PHP]
+  E --> F[SQLite]
 ```
